@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* VNU-IS Brand Palette */
+  --color-vnu-navy: #0C234B;
+  --color-vnu-navy-light: #1B3B72;
+  --color-vnu-navy-dark: #071632;
+  --color-vnu-gold: #C9A227;
+  --color-vnu-gold-light: #F3E5AB;
+  --color-vnu-gold-dark: #9B7914;
+
+  /* Excel Cell Conventions (FR-CALC-12) */
+  --color-excel-input-bg: #FFF2CC;
+  --color-excel-input-text: #0000FF;
+  --color-excel-output-bg: #E2EFDA;
+  --color-excel-link-text: #008000;
+}
+
+/* Print / A4 PDF Export Styles (NFR-05) */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 12mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
